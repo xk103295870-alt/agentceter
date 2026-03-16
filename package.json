@@ -7,8 +7,8 @@
   "scripts": {
     "dev": "node --import tsx src/index.ts",
     "dev:continuous": "cross-env MONITOR_CONTINUOUS=true node --import tsx src/index.ts",
-    "dev:ui": "cross-env UI_MODE=true node --import tsx src/index.ts",
-    "smoke:ui": "node scripts/ui-smoke.js",
+    "dev:ui": "node --import tsx scripts/dev-ui.ts",
+    "smoke:ui": "node --import tsx scripts/ui-smoke.ts",
     "command:backup-export": "cross-env APP_COMMAND=backup-export node --import tsx src/index.ts",
     "avatars:export": "node --import tsx scripts/export-staff-avatars.ts",
     "command:import-validate": "cross-env APP_COMMAND=import-validate node --import tsx src/index.ts",
@@ -43,3 +43,4 @@
     "typescript": "^5.8.2"
   }
 }
+
